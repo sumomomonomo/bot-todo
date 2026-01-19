@@ -9,7 +9,9 @@ Slack Bolt (Node.js) を用いて作成した、Slack上でTodo管理ができ�
 ## 主な機能
 - Todoの追加
 - Todo一覧の表示
-- （必要に応じて追加）
+- Todoの完了処理
+- 完了したTodo一覧の表示
+- Todoの削除、完了したTodoの削除
 
 ---
 
